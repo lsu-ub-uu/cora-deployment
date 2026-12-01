@@ -64,4 +64,4 @@ docker:
   rest: systemone-docker:1.51.0
   apache: systemone-docker-apache:1.23.0
   console: cora-docker-console:1.4.0
-  apihelper: cora-docker-api-helper:1.10.0
+  apihelper: cora-docker-api-helper:1.11.0
