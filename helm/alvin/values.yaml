@@ -61,7 +61,7 @@ docker:
   rabbitmq: cora-docker-rabbitmq:1.7.0
   fedora: cora-docker-fedora:1.7.0
   nfs: cora-docker-nfs:0.4.0
-  solr: alvin-docker-solr:1.4.0
+  solr: alvin-docker-solr:1.5.0
   idplogin: cora-docker-idplogin:1.10.0
   iip: cora-docker-iipimageserver:1.5.0
   login: cora-docker-login:1.8.0
