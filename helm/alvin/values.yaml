@@ -73,6 +73,6 @@ docker:
   rest: alvin-docker-cora:1.48.0
   console: cora-docker-console:1.4.0
   alvinclient: alvin-docker-alvinclient:1.60.0
-  apache: alvin-docker-apache:1.21.0
+  apache: alvin-docker-apache:1.22.0
   urnnbn: cora-docker-urnnbn:1.3.0
   apihelper: cora-docker-api-helper:1.11.0
