@@ -62,6 +62,6 @@ docker:
   postgresql: systemone-docker-postgresql:1.143.0
   fitnesse: systemone-docker-fitnesse:1.81.0
   rest: systemone-docker:1.52.0
-  apache: systemone-docker-apache:1.24.0
+  apache: systemone-docker-apache:1.25.0
   console: cora-docker-console:1.4.0
   apihelper: cora-docker-api-helper:1.11.0
