@@ -59,7 +59,7 @@ docker:
   gatekeeper: cora-docker-gatekeeper:1.6.0
   login: cora-docker-login:1.8.0
   jsclient: cora-docker-jsclient:1.40.0
-  postgresql: systemone-docker-postgresql:1.142.0
+  postgresql: systemone-docker-postgresql:1.143.0
   fitnesse: systemone-docker-fitnesse:1.79.0
   rest: systemone-docker:1.52.0
   apache: systemone-docker-apache:1.24.0
